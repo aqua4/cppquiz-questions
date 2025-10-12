@@ -7,7 +7,7 @@ from tqdm import tqdm
 # --- Configuration ---
 BASE_URL = "https://cppquiz.org/quiz/question/{}"
 START_QUESTION = 1
-MAX_QUESTION = 377
+MAX_QUESTION = 400
 MAX_WORKERS = 10  # Number of parallel requests to make
 
 # It's good practice to set a User-Agent

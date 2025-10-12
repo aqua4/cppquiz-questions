@@ -1,5 +1,5 @@
 # cppquiz-questions
-List of C++ Quiz (cppquiz.org) questions:
+List of [C++ Quiz](https://github.com/knatten/cppquiz) (cppquiz.org) questions:
 
 ## Difficulty Level 1
 
@@ -120,6 +120,8 @@ https://cppquiz.org/quiz/question/340
 https://cppquiz.org/quiz/question/342
 
 https://cppquiz.org/quiz/question/354
+
+https://cppquiz.org/quiz/question/391
 
 ## Difficulty Level 2
 
@@ -310,6 +312,10 @@ https://cppquiz.org/quiz/question/370
 https://cppquiz.org/quiz/question/374
 
 https://cppquiz.org/quiz/question/375
+
+https://cppquiz.org/quiz/question/389
+
+https://cppquiz.org/quiz/question/393
 
 ## Difficulty Level 3
 
